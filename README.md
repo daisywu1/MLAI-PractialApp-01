@@ -1,5 +1,7 @@
 Will the Customer Accept the Coupon?
+
 Project Overview
+
 This project explores the factors that influence a driver's decision to accept a coupon delivered to their mobile phone while driving. Using data from the UCI Machine Learning Repository, we perform Exploratory Data Analysis (EDA) to distinguish between customers who accepted a coupon versus those who did not based on various scenarios (weather, passengers, time of day, etc.).
 
 Data Context
